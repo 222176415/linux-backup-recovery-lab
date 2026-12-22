@@ -1,0 +1,2 @@
+# Automated Linux Backup & Recovery Engine
+Designed and documented a reproducible backup and disaster-recovery workflow on Ubuntu 22.04 LTS. Built modular Bash automation utilizing rsync hard-link snapshots (--link-dest), build-artifact exclusion rules (.git, node_modules, bin, obj), and automated retention pruning. Scheduled unattended execution via user-level systemd timers with structured logging, and validated recovery readiness through automated restore drills (diff -qr and permission audits).
