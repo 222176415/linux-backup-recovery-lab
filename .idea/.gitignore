@@ -1,0 +1,39 @@
+﻿# Default ignored files
+/shelf/
+/workspace.xml
+# Rider ignored files
+/contentModel.xml
+/.idea.Automated Linux Backup & Recovery Engine.iml
+/projectSettingsUpdater.xml
+/modules.xml
+# Editor-based HTTP Client requests
+/httpRequests/
+# Ignored default folder with query files
+/queries/
+# Datasource local storage ignored files
+/dataSources/
+/dataSources.local.xml
+
+cat << 'EOF' > ~/projects/linux-rsync-lab/.gitignore
+# Temporary restore & dry-run test targets
+/tmp/
+restore-check/
+slash-test/
+
+# Raw/unredacted screenshot staging & local archives
+*.tar.gz
+*.zip
+raw-captures/
+
+# Editor & OS artifacts
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# Local environment overrides
+.env
+*.local
+EOF
