@@ -1,0 +1,8 @@
+﻿cat << 'EOF' > ~/projects/linux-rsync-lab/config/rsync-exclude.txt
+.git/
+node_modules/
+bin/
+obj/
+*.tmp
+.DS_Store
+EOF

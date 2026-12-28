@@ -1,0 +1,23 @@
+﻿cat << 'EOF' > ~/projects/linux-rsync-lab/systemd/rsync-lab.service
+[Unit]
+Description=Automated Linux Rsync Lab Backup
+After=default.target
+
+[Service]
+Type=oneshot
+ExecStart=%h/projects/linux-rsync-lab/bin/backup-sync.sh
+StandardOutput=journal
+StandardError=journal
+EOF
+
+cat << 'EOF' > ~/projects/linux-rsync-lab/systemd/rsync-lab.timer
+[Unit]
+Description=Daily Schedule for Rsync Lab Backup
+
+[Timer]
+OnCalendar=daily
+Persistent=true
+
+[Install]
+WantedBy=timers.target
+EOF
