@@ -91,4 +91,3 @@ Run `git status` after creating both files to confirm `.gitignore` and `README.m
 cd ~/projects/linux-rsync-lab && git status
 ```
 
-<FollowUp label="Want me to give you the Git commands to initialize, verify, and push this repo to GitHub?" query="Give me the exact Git commands to initialize the repository, verify no sensitive or ignored files are staged, and push it to GitHub under linux-backup-recovery-lab."/>
